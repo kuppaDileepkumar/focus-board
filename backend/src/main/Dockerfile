@@ -9,7 +9,7 @@ RUN mvn -B -DskipTests package
 FROM eclipse-temurin:17-jre
 WORKDIR /app
 
-COPY --from=build /workspace/target/*.jar app.jar
+COPY --from=build /workspace/target/focus_board-0.0.1-SNAPSHOT.jar app.jar
 
 EXPOSE 10000
 ENTRYPOINT ["java", "-jar", "app.jar"]
