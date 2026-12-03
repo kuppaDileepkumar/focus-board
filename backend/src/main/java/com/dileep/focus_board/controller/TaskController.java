@@ -12,7 +12,7 @@ import java.util.List;
 @CrossOrigin(origins = {
     "http://localhost:5173",
     "http://localhost:3000",
-    "https://your-frontend.onrender.com"
+    "https://your-project.vercel.app"
 }) // Allows Vite & CRA frontends
 public class TaskController {
 
