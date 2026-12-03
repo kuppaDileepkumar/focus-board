@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./index.css";
 const API =
-  import.meta.env.VITE_API_URL ?? "https://focus-board-zzyb.onrender.com/api/tasks";
+  import.meta.env.VITE_API_URL ?? "https://focus-board-gd5j.onrender.com/api/tasks";
 
 const emptyForm = {
   title: "",
